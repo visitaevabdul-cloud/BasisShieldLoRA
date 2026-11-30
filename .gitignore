@@ -26,6 +26,7 @@ build/
 Thumbs.db
 .cache/
 wandb/
+_cpp_build/
 
 # Secrets & Environment
 .env
