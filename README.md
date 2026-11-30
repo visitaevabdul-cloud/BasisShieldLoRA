@@ -5,6 +5,10 @@
 <h1 align="center">BasisShieldLoRA v2 — Weight-Bound Hash Chain &amp; Active TAR</h1>
 
 <p align="center">
+  <strong>🇺🇸 English</strong> | <a href="README.ru.md">🇷🇺 Русский</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Version-v2%20(Hash--Chain%20%2B%20TAR)-58a6ff?style=for-the-badge" alt="Version" />
   <img src="https://img.shields.io/badge/PyTorch-2.x-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/VRAM-3.34%20GB%20on%20GTX%201660%20Ti-76b900?style=for-the-badge&logo=nvidia&logoColor=white" alt="VRAM" />
